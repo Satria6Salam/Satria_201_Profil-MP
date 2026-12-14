@@ -21,4 +21,4 @@
 |  11 | 25-10-2026  | 08  | Ujian Tengah Seemester  | [Modul UTS](https://drive.google.com/file/d/1QcjY9hQcnaiWsr9G6grjSQ0Lihjohbiw/view) | [Program](https://github.com/Satria6Salam/Aplikasi-Mobile/tree/main/smart_receipt) |
 |  12 | 05-11-2026  | 09  | Akses Lokasi dengan GPS di Flutter  | [Modul 12](https://drive.google.com/file/d/18cUt4MQRIhlqKp7veWVgarv9wVnDIlUW/view) | [Program](https://github.com/Satria6Salam/Aplikasi-Mobile/tree/main/lokasi_flutter) |
 |  13 | 19-11-2026  | 10  | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API  | [Modul 13](https://drive.google.com/file/d/1_zpK1xXbnMxZZMD86aHx0k0PDZTNKkHm/view) | [Program](https://github.com/Satria6Salam/Aplikasi-Mobile/tree/main/modul_13) |
-|  14 | 11-12-2026  | 11  | Ujian Akhir Semester  | [Modul UAS]() | [Program]() |
+|  14 | 11-12-2026  | 11  | Ujian Akhir Semester  | [Modul UAS]() | [Program](https://github.com/Satria6Salam/Aplikasi-Mobile/tree/main/smart_receipt) |
