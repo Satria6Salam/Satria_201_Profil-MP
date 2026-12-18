@@ -24,4 +24,4 @@
 |  12 | 05-11-2026  | 09  | Akses Lokasi dengan GPS di Flutter  | [Modul 12](https://drive.google.com/file/d/18cUt4MQRIhlqKp7veWVgarv9wVnDIlUW/view) | [Program](https://github.com/Satria6Salam/Aplikasi-Mobile/tree/main/lokasi_flutter) |
 |  13 | 19-11-2026  | 10  | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API  | [Modul 13](https://drive.google.com/file/d/1_zpK1xXbnMxZZMD86aHx0k0PDZTNKkHm/view) | [Program](https://github.com/Satria6Salam/Aplikasi-Mobile/tree/main/modul_13) |
 |  14 | 11-12-2026  | 11  | Ujian Akhir Semester  | [Modul UAS](https://drive.google.com/file/d/1kKXdEKjADHvh7r_01Z3bfAH2KPb2lPq1/view) | [Program](https://github.com/Satria6Salam/Aplikasi-Mobile/tree/main/smart_receipt) |
-|  14 | 11-12-2026  | 12  | Kartu Kendali  | [Foto](https://drive.google.com/file/d/1ovBK-jiL7Bjbto4AmnK8lf4jeH0K0o9p/view) | [-]() |
+|  14 | 11-12-2026  | 12  | Kartu Kendali  | [Foto](https://drive.google.com/file/d/1ovBK-jiL7Bjbto4AmnK8lf4jeH0K0o9p/view) | [-] |
